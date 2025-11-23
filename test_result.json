@@ -1,0 +1,106 @@
+{
+  "overall_score": 81,
+  "max_score": 100,
+  "percentage": 81.0,
+  "transcript_info": {
+    "word_count": 130,
+    "sentence_count": 11,
+    "duration_sec": 52
+  },
+  "criteria_scores": [
+    {
+      "criterion": "Content & Structure",
+      "score": 35,
+      "max_score": 40,
+      "weightage": 40,
+      "percentage": 87.5,
+      "feedback": [
+        "✓ Basic salutation present.",
+        "✓ All required information present (Name, Age, School, Place)",
+        "✓ Good additional details: hobbies, family",
+        "✓ Introduction follows logical order"
+      ],
+      "details": {
+        "salutation": "normal",
+        "required_keywords": [
+          "name",
+          "age",
+          "school",
+          "place"
+        ],
+        "missing_required": [],
+        "required_count": 4,
+        "optional_keywords": [
+          "hobbies",
+          "family"
+        ],
+        "optional_count": 2,
+        "flow_correct": true
+      }
+    },
+    {
+      "criterion": "Speech Rate",
+      "score": 6,
+      "max_score": 10,
+      "weightage": 10,
+      "percentage": 60.0,
+      "feedback": [
+        "✓ Slightly fast: 150 WPM",
+        "   Note: This is still a natural conversational pace"
+      ],
+      "details": {
+        "wpm": 150.0
+      }
+    },
+    {
+      "criterion": "Language & Grammar",
+      "score": 10,
+      "max_score": 10,
+      "weightage": 20,
+      "percentage": 100.0,
+      "feedback": [
+        "✓ Excellent grammar (accuracy: 92.0%, only 10 minor errors)"
+      ],
+      "details": {
+        "accuracy": 0.92,
+        "errors": 10,
+        "words": 130,
+        "error_rate_percent": 7.7
+      }
+    },
+    {
+      "criterion": "Clarity",
+      "score": 15,
+      "max_score": 15,
+      "weightage": 15,
+      "percentage": 100.0,
+      "feedback": [
+        "✓ Perfect clarity! No filler words detected."
+      ],
+      "details": {
+        "filler_count": 0,
+        "filler_rate_percent": 0.0,
+        "word_count": 130,
+        "found_fillers": {}
+      }
+    },
+    {
+      "criterion": "Engagement",
+      "score": 15,
+      "max_score": 15,
+      "weightage": 15,
+      "percentage": 100.0,
+      "feedback": [
+        "✓ Highly engaging and positive tone! (score: 0.93)",
+        "   Excellent enthusiasm and personal warmth detected"
+      ],
+      "details": {
+        "sentiment_score": 0.93,
+        "raw_sentiment": 0.88,
+        "word_count": 130,
+        "calibration_context": "long",
+        "boost_applied": 0.05
+      }
+    }
+  ]
+}
